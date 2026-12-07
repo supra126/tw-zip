@@ -35,69 +35,134 @@
   ],
   "exports": {
     ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/index.js",
-      "require": "./dist/index.cjs"
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
     },
     "./react": {
-      "types": "./dist/react/index.d.ts",
-      "import": "./dist/react/index.js",
-      "require": "./dist/react/index.cjs"
+      "import": {
+        "types": "./dist/react/index.d.ts",
+        "default": "./dist/react/index.js"
+      },
+      "require": {
+        "types": "./dist/react/index.d.cts",
+        "default": "./dist/react/index.cjs"
+      }
     },
     "./vue": {
-      "types": "./dist/vue/index.d.ts",
-      "import": "./dist/vue/index.js",
-      "require": "./dist/vue/index.cjs"
+      "import": {
+        "types": "./dist/vue/index.d.ts",
+        "default": "./dist/vue/index.js"
+      },
+      "require": {
+        "types": "./dist/vue/index.d.cts",
+        "default": "./dist/vue/index.cjs"
+      }
     },
     "./zip6": {
-      "types": "./dist/zip6/index.d.ts",
-      "import": "./dist/zip6/index.js",
-      "require": "./dist/zip6/index.cjs"
+      "import": {
+        "types": "./dist/zip6/index.d.ts",
+        "default": "./dist/zip6/index.js"
+      },
+      "require": {
+        "types": "./dist/zip6/index.d.cts",
+        "default": "./dist/zip6/index.cjs"
+      }
     },
     "./react/lazy": {
-      "types": "./dist/react/lazy.d.ts",
-      "import": "./dist/react/lazy.js",
-      "require": "./dist/react/lazy.cjs"
+      "import": {
+        "types": "./dist/react/lazy.d.ts",
+        "default": "./dist/react/lazy.js"
+      },
+      "require": {
+        "types": "./dist/react/lazy.d.cts",
+        "default": "./dist/react/lazy.cjs"
+      }
     },
     "./vue/lazy": {
-      "types": "./dist/vue/lazy.d.ts",
-      "import": "./dist/vue/lazy.js",
-      "require": "./dist/vue/lazy.cjs"
+      "import": {
+        "types": "./dist/vue/lazy.d.ts",
+        "default": "./dist/vue/lazy.js"
+      },
+      "require": {
+        "types": "./dist/vue/lazy.d.cts",
+        "default": "./dist/vue/lazy.cjs"
+      }
     },
     "./zip6/loader": {
-      "types": "./dist/zip6/loader.d.ts",
-      "import": "./dist/zip6/loader.js",
-      "require": "./dist/zip6/loader.cjs"
+      "import": {
+        "types": "./dist/zip6/loader.d.ts",
+        "default": "./dist/zip6/loader.js"
+      },
+      "require": {
+        "types": "./dist/zip6/loader.d.cts",
+        "default": "./dist/zip6/loader.cjs"
+      }
     },
     "./svelte": {
-      "types": "./dist/svelte/index.d.ts",
-      "import": "./dist/svelte/index.js",
-      "require": "./dist/svelte/index.cjs"
+      "import": {
+        "types": "./dist/svelte/index.d.ts",
+        "default": "./dist/svelte/index.js"
+      },
+      "require": {
+        "types": "./dist/svelte/index.d.cts",
+        "default": "./dist/svelte/index.cjs"
+      }
     },
     "./svelte/lazy": {
-      "types": "./dist/svelte/lazy.d.ts",
-      "import": "./dist/svelte/lazy.js",
-      "require": "./dist/svelte/lazy.cjs"
+      "import": {
+        "types": "./dist/svelte/lazy.d.ts",
+        "default": "./dist/svelte/lazy.js"
+      },
+      "require": {
+        "types": "./dist/svelte/lazy.d.cts",
+        "default": "./dist/svelte/lazy.cjs"
+      }
     },
     "./solidjs": {
-      "types": "./dist/solidjs/index.d.ts",
-      "import": "./dist/solidjs/index.js",
-      "require": "./dist/solidjs/index.cjs"
+      "import": {
+        "types": "./dist/solidjs/index.d.ts",
+        "default": "./dist/solidjs/index.js"
+      },
+      "require": {
+        "types": "./dist/solidjs/index.d.cts",
+        "default": "./dist/solidjs/index.cjs"
+      }
     },
     "./solidjs/lazy": {
-      "types": "./dist/solidjs/lazy.d.ts",
-      "import": "./dist/solidjs/lazy.js",
-      "require": "./dist/solidjs/lazy.cjs"
+      "import": {
+        "types": "./dist/solidjs/lazy.d.ts",
+        "default": "./dist/solidjs/lazy.js"
+      },
+      "require": {
+        "types": "./dist/solidjs/lazy.d.cts",
+        "default": "./dist/solidjs/lazy.cjs"
+      }
     },
     "./angular": {
-      "types": "./dist/angular/index.d.ts",
-      "import": "./dist/angular/index.js",
-      "require": "./dist/angular/index.cjs"
+      "import": {
+        "types": "./dist/angular/index.d.ts",
+        "default": "./dist/angular/index.js"
+      },
+      "require": {
+        "types": "./dist/angular/index.d.cts",
+        "default": "./dist/angular/index.cjs"
+      }
     },
     "./angular/lazy": {
-      "types": "./dist/angular/lazy.d.ts",
-      "import": "./dist/angular/lazy.js",
-      "require": "./dist/angular/lazy.cjs"
+      "import": {
+        "types": "./dist/angular/lazy.d.ts",
+        "default": "./dist/angular/lazy.js"
+      },
+      "require": {
+        "types": "./dist/angular/lazy.d.cts",
+        "default": "./dist/angular/lazy.cjs"
+      }
     }
   },
   "main": "./dist/index.cjs",
