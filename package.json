@@ -227,6 +227,7 @@
     "test": "vitest",
     "bench": "vitest bench",
     "lint": "eslint .",
+    "lint:pkg": "publint --strict && attw --pack .",
     "release": "npx bumpp && npm publish --access public",
     "release:jsr": "node -e \"const p=require('./package.json'),d=require('./deno.json');d.version=p.version;require('fs').writeFileSync('deno.json',JSON.stringify(d,null,2)+'\\n')\" && deno publish",
     "typecheck": "tsc --noEmit",
@@ -258,6 +259,7 @@
   },
   "devDependencies": {
     "@angular/core": "^21.1.2",
+    "@arethetypeswrong/cli": "^0.18.5",
     "@eslint/js": "^9.28.0",
     "@testing-library/dom": "^10.4.1",
     "@testing-library/react": "^16.3.2",
@@ -270,6 +272,7 @@
     "husky": "^9.1.7",
     "jsdom": "^28.0.0",
     "lint-staged": "^16.2.7",
+    "publint": "^0.3.25",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "solid-js": "^1.9.11",
