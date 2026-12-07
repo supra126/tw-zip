@@ -38,3 +38,6 @@ jobs:
 
       - name: Build
         run: npm run build
+
+      - name: Lint package (publint + attw)
+        run: npm run lint:pkg
